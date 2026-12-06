@@ -200,3 +200,7 @@ Bu proje **CC BY-NC-SA 4.0** lisansı altındadır. Projenin ruhuna aykırı kul
 **"Böri tegi erdemlik"**
 *(Kurt gibi erdemli, otonom ve kararlı)*
 Nizamı kur, stratejiyi yönet, geleceği kodla.
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
